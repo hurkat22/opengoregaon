@@ -1,0 +1,23 @@
+#sportctl{right:16px;bottom:16px;padding:10px 12px 9px;width:258px;font-size:12px;color:var(--ink2);max-height:calc(100% - 120px);overflow:auto}
+#sportctl[hidden]{display:none}
+#sportctl h3{margin:0;font:500 10.5px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--ink)}
+#sportctl .ssum{margin:4px 0 6px;font-size:11px;color:var(--ink3);line-height:1.35}
+#sportctl .sfam{font:500 9.5px Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);margin:7px 0 2px;display:flex;align-items:center;gap:6px}
+#sportctl .sfam i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+#sportctl label{display:flex;align-items:center;gap:6px;padding:1px 0;cursor:pointer}
+#sportctl label input{margin:0}
+#sportctl label em{font-style:normal;margin-left:auto;color:var(--ink3);font-variant-numeric:tabular-nums}
+#sportctl .sacc{display:flex;gap:0;margin:2px 0 4px;border:1px solid var(--rule2)}
+#sportctl .sacc button{flex:1;border:0;border-left:1px solid var(--rule2);background:transparent;font:500 10.5px Jost,sans-serif;letter-spacing:.06em;padding:4px 0;cursor:pointer;color:var(--ink2);width:auto;height:auto}
+#sportctl .sacc button:first-child{border-left:0}
+#sportctl .sacc button.on{background:var(--ink);color:#fbfaf6}
+#sportctl .skey{display:flex;gap:12px;align-items:center;font-size:10.5px;color:var(--ink3);margin:4px 0 2px}
+#sportctl .skey span{display:flex;align-items:center;gap:5px}
+#sportctl .snote{margin:6px 0 0;font-size:10px;line-height:1.35;color:var(--ink3)}
+#sportctl .slink{font-size:10.5px;color:var(--accent);cursor:pointer;background:none;border:0;padding:0;width:auto;height:auto;display:inline}
+.spm{width:22px;height:22px;border-radius:50%;background:var(--c);color:#fff;font:600 8px/1 Jost,sans-serif;letter-spacing:.02em;display:grid;place-items:center;border:2px solid #fbfaf6;box-shadow:0 1px 3px rgba(0,0,0,.3);position:relative}
+.spm.paid{background:#fbfaf6;color:var(--c);border:2.5px solid var(--c)}
+.spm.sw{width:12px;height:12px;font-size:0;border-width:1.5px;box-shadow:none}
+.spm b{position:absolute;top:-5px;right:-6px;background:var(--ink);color:#fbfaf6;font:600 7.5px/1 Jost,sans-serif;border-radius:6px;padding:2px 3px}
+.sptip b{font-weight:500}.sptip .k{color:#8a8c80}
+@media (max-width:760px){#sportctl{left:8px;right:8px;width:auto;bottom:8px;max-height:45%}}
